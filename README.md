@@ -54,6 +54,8 @@ I'm driven to build data-driven financial and business models that simplify deci
 
 ## 🚀 Featured Projects
 
+- **[JobPilot](https://github.com/g3loops/JobPilot)** — AI job matcher & résumé builder: semantic search over ~50k postings from a 47 GB dump, online learning-to-rank, and LLM-tailored résumés (FastAPI, sentence-transformers, Docker)
+- **[Netflix Tableau Dashboard](https://github.com/g3loops/Netflix-Tableau-Dashboard)** — interactive Tableau dashboard analyzing Netflix content by genre, country, ratings, and growth over time
 - **[SQL Analytics Portfolio](https://github.com/g3loops/SQL-Analytical-Portfolio)** — schema design, analytical querying, and data-quality debugging across three SQL projects
 - **[Bank Marketing ML](https://github.com/g3loops/Bank-Marketing-ML)** — predicting term-deposit subscriptions with four classification models (ROC-AUC & Lift)
 - **[California Livability Index](https://github.com/g3loops/California-Livability-Index)** — scraping AQI, crime, and housing data into a MongoDB-backed livability index
