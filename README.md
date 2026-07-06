@@ -55,8 +55,8 @@ I'm driven to build data-driven financial and business models that simplify deci
 ## 🚀 Featured Projects
 
 - **[SQL Analytics Portfolio](https://github.com/g3loops/SQL-Analytical-Portfolio)** — schema design, analytical querying, and data-quality debugging across three SQL projects
-- **[Bank Marketing ML](https://github.com/g3loops/bank-marketing-ml)** — predicting term-deposit subscriptions with four classification models (ROC-AUC & Lift)
-- **[California Livability Index](https://github.com/g3loops/california-livability-index)** — scraping AQI, crime, and housing data into a MongoDB-backed livability index
+- **[Bank Marketing ML](https://github.com/g3loops/Bank-Marketing-ML)** — predicting term-deposit subscriptions with four classification models (ROC-AUC & Lift)
+- **[California Livability Index](https://github.com/g3loops/California-Livability-Index)** — scraping AQI, crime, and housing data into a MongoDB-backed livability index
 
 ---
 
